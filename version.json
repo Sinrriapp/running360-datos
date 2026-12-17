@@ -1,7 +1,7 @@
 {
- "versionCode": 3,
- "versionName": "3.0",
+ "versionCode": 4,
+ "versionName": "4.0",
  "apk": "https://raw.githubusercontent.com/Sinrriapp/running360-datos/main/Running360.apk",
  "fecha": "2026-12-17",
- "notas": "Botón Actualizar dentro de la app.\nCalendario de carreras, eventos y festivales que se renueva todos los días.\nPróximas carreras en Inicio."
+ "notas": "Calendario solo de Argentina, con filtro de zona: Buenos Aires (Ciudad y provincia) o todo el país.\n39 eventos próximos, 24 en Buenos Aires."
 }
